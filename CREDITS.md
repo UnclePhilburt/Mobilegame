@@ -33,3 +33,6 @@ Idris and Sora use adjusted MakeHuman hm08 head topology and low-poly eyes with 
 
 
 For a lighter mesh on mobile, male_lod.blend has 9,401 triangles and female_lod.blend has 8,531. Their textures, spatial alignment and material names match the detailed versions.
+
+## Klyra 0.9.0
+The orbital dome, plaza arches, gardens, shuttles, Lumen conservatory, footbridges, trees, flowers, butterflies and robot destruction effects were created for Klyra. The garden uses the previously credited ground, bark and paving textures. The explosion sounds are original synthesised audio.

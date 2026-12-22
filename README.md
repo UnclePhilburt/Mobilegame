@@ -1,12 +1,28 @@
-# Klyra 0.8.0
+# Klyra 0.9.0
 
 [**Download Android APK (ARM64)**](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Klyra.apk) · [32-bit ARM APK](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Klyra-armv7.apk) · [SHA-256 checksums](SHA256SUMS)
 
-Choose ARM64 for most current phones. Use the 32-bit build for older ARMv7 devices. Install one APK. Choose Update to keep your existing Klyra progress. These builds use the same development certificate as 0.7.1. The standalone Armory preview can be uninstalled separately.
+Choose ARM64 for most current phones. Use the 32-bit build for older ARMv7 devices. Install one APK. Choose Update to keep your existing Klyra progress. These builds use the same development certificate as 0.8.0. The standalone Armory preview can be uninstalled separately.
 
 ![Haven](haven.jpg)
 
 Explore Haven, choose a destination on Earth, and take Sunfall and Rook into the Sun Engine. This Android test is single-player. All upgrades come from play.
+
+## Lumen glasshouse
+
+When you enter Haven, **turn around and cross both bridges**. The arrow beside Glasshouse shows which way to go. Walk through the gold arch under the Lumen sign. You can come in from all four sides. The long aisle follows the outer garden path.
+
+Each of the eight beds has a different mix of flowers. Look up for hanging baskets and watch the butterflies settle on blooms. Head back outside to follow either river, walk through the flowering groves or watch the shuttles pass under the dome. The shops and Transit are still in the center.
+
+![Approaching Lumen across the river](lumen.jpg)
+
+![Hanging baskets and flowering trees](gallery.jpg)
+
+![Butterflies among the flowers](butterflies.jpg)
+
+![River Walk](river.jpg)
+
+![Haven’s dome](dome.jpg)
 
 ## Weapons
 
@@ -20,6 +36,10 @@ The bar over an enemy shows remaining health. The pale trail shows the last hit.
 ![Sunfall reload](reload.jpg)
 
 ![Enemy health display](field.jpg)
+
+When a bot goes down, its armor and limbs fly apart and bounce on the ground. The blast varies by enemy and by the finishing hit. The Particles and Local lights switches control extra effects.
+
+![A destroyed guard in Chime Court](wreck.jpg)
 
 ## Graphics
 
