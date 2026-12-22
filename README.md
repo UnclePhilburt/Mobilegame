@@ -1,6 +1,6 @@
-# Relay Drift • Alpine Valley
+# Relay Drift • Alpine Valley v0.4.0
 
-[**Download the Android APK**](https://github.com/UnclePhilburt/Mobilegame/releases/latest/download/RelayDrift.apk) · [Release notes and checksum](https://github.com/UnclePhilburt/Mobilegame/releases/latest)
+[**Download the Android APK**](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/RelayDrift.apk) · [SHA-256 checksum](SHA256SUMS)
 
 Explore a mountain valley in this single-player Godot FPS prototype. Track six landmarks, swim across Mirror Lake and practice on patrol drones. There are no timed waves.
 
