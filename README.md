@@ -1,35 +1,46 @@
-# Klyra 0.10.0
+# Klyra 0.11.0
 
 [**Download Android APK (ARM64)**](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Klyra.apk) · [32-bit ARM APK](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Klyra-armv7.apk) · [SHA-256 checksums](SHA256SUMS)
 
-Choose ARM64 for most current phones. Use the 32-bit build for older ARMv7 devices. Install one APK. Choose Update to keep your existing Klyra progress. These builds use the same development certificate as 0.9.0. The standalone Armory preview can be uninstalled separately.
+Choose ARM64 for most current phones. Use the 32-bit build for older ARMv7 devices. Install one APK. Choose Update to keep your existing Klyra progress. These builds use the same development certificate as 0.10.0. The standalone Armory preview can be uninstalled separately.
 
 ![Haven](haven.jpg)
 
 Explore Haven, choose a destination on Earth, and take Sunfall and Rook into the Sun Engine. This Android test is single-player. All upgrades come from play.
 
-## The people of Haven
+## Life in Haven
 
-Twelve new residents join the nineteen couriers and three shopkeepers. Look for the engineer in yellow and the courier in red as you enter the plaza. An arborist robot walks the bridge to the glasshouse, where the gardener checks on the flower beds.
+Walk through the doves at the entrance and watch them scatter. Near the Armory and Infirmary, look for the red market canopies. Seven residents in three groups take turns speaking and listening through gestures and nods. The conversations are silent. The produce stands are scenery. Idris, Sora and Vale still run the shops and Transit.
 
-Each walker takes steps based on distance traveled. Boots roll from heel to toe, knees bend for the ground underfoot and arms follow the stride. Walkers slow down near other residents and pause along their routes. Approach the new residents from the front and they may look over and wave. The shopkeepers turn toward you and nod. Idris, Sora and Vale still handle the shops and Transit.
+The other 24 residents walk the plaza, bridges and gardens. Step into someone’s path, then move aside to watch them brake, settle their weight and walk on. Feet roll from heel to toe, strides shorten on slopes and heads turn into bends. Residents no longer wave at you.
 
-The new residents are ambient characters. They have no dialogue menus or quests.
+[Watch 19 seconds of walking and conversation animation](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Haven-Walks.mp4). This Godot test stage shows the twelve newest residents in four groups of three, followed by a conversation. The music is from the fountain show.
 
-[Download the motion preview](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Haven-Walks.mp4) · Four groups of three, captured on a Godot test stage.
+![A courier on the plaza](courier.jpg)
 
-![Courier greeting the player](courier.jpg)
+![The doves take off](doves.jpg)
 
-![Arborist on the bridge](arborist.jpg)
+![Three residents talking beside the produce stand](terrace.jpg)
 
-![Lumen gardener](gardener.jpg)
+### By the water
 
+Turn around at spawn and follow the **Glasshouse** marker. At either river, face the water from the bank or a bridge and tap **Feed Koi**. Look down to see fish gather around the floating food. Feeding costs no credits.
+
+Return to the central fountain for a musical water and light show. When it ends, approach the pool and tap **Play Fountain** to repeat it. Look up between the two shops to see freighters and their escorts beyond the dome.
+
+![Feeding the koi](koi.jpg)
+
+![A convoy passing over the fountain](convoy.jpg)
 
 ## Lumen glasshouse
 
 When you enter Haven, **turn around and cross both bridges**. The arrow beside Glasshouse shows which way to go. Walk through the gold arch under the Lumen sign. You can come in from all four sides. The long aisle follows the outer garden path.
 
 Each of the eight beds has a different mix of flowers. Look up for hanging baskets and watch the butterflies settle on blooms. Head back outside to follow either river, walk through the flowering groves or watch the shuttles pass under the dome. The shops and Transit are still in the center.
+
+![The arborist on the way to the glasshouse](arborist.jpg)
+
+![Walking among the flower beds](gardener.jpg)
 
 ![Approaching Lumen across the river](lumen.jpg)
 

@@ -39,3 +39,6 @@ The orbital dome, plaza arches, gardens, shuttles, Lumen conservatory, footbridg
 
 ## Klyra 0.10.0
 The twelve additional Haven residents, walking and greeting animations are original Klyra work. Human heads and eyes use the credited MakeHuman assets and adaptations above. The Earth sky uses a 2048 × 1024 precomputed color pass of the original sky panorama with sun and horizon lighting rendered in game.
+
+## Klyra 0.11.0
+The Haven produce stalls, café furniture, Argosy transports and Kestrel escorts were modeled in Blender for Klyra. The koi, doves, fountain choreography, walking solver and conversation gestures are original work. The fountain theme, bird calls and feeding sounds were synthesized for this build.
