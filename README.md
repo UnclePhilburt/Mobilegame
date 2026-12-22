@@ -1,26 +1,29 @@
-# Relay Drift • Sunfall v0.5.0
+# Relay Drift · Breakwater v0.6.0
 
-[**Download the Android APK**](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/RelayDrift.apk) · [SHA-256 checksum](SHA256SUMS)
+[**Download Android APK · 97 MB**](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/RelayDrift.apk) · [SHA-256](SHA256SUMS)
 
-Explore a mountain valley in this single-player Godot FPS prototype. Track six landmarks, swim across Mirror Lake and practice on patrol drones. There are no timed waves.
+Open the APK on an ARM Android device running Android 7 or newer. Choose **Update** over v0.5. This single-player test build uses a development signing certificate.
 
-![In-game view from Green Valley](valley.jpg)
+## Explore
+Open MAP and track **07 Breakwater** for the market, lanterns and well. Track **08 Cinder Works** for the refinery, crane and open machine hall. Walk within 12 metres to unlock fast travel. From the starting trail, head south to the junction. Continue south to town or head east for the factory. The houses are closed and the stalls are scenery.
 
-## Install
-Open the APK on an Android ARM device running Android 7 or later. If you have v0.4, choose Update. The test build uses a development signing certificate. Ultra graphics are enabled by default. Performance and heat depend on the phone.
+![Breakwater market](plaza.jpg)
+![Cinder Works service yard](yard.jpg)
+![Lattice crane](crane.jpg)
+![Turbine hall](shed.jpg)
+
+## Performance
+Tap **Balanced** next to aim speed in MAP to cycle through **Smooth**, **Ultra** and **Balanced**. Smooth reduces rendering resolution and disables multisampling. Ultra requests native rendering and 8× MSAA. The selection saves locally.
+
+The HUD reports FPS and the slowest frame in milliseconds during each sampling window. Lower peak times mean fewer long frames. At a steady 60 FPS each frame takes about 16.7 ms. Test the same walking route on each setting to compare.
 
 ## Controls
-- Push the left stick to move and reach the outer edge to sprint. Drag on the right to look.
-- Tap the arrow to jump. Use ADS to aim, hold FIRE to shoot and tap the ammo indicator to replace the cylinder.
-- Open MAP and pick a location to track. Approach within 12 metres to unlock fast travel.
+- Push the left stick to move and reach its outer edge to sprint. Drag on the right to look.
+- Tap the arrow to jump. Use ADS to aim, hold FIRE to shoot and tap the ammo indicator to reload.
+- Swim across Mirror Lake or practice on the original twelve patrol drones. There are no waves or timers.
 
-## Credits
-Built with [Godot](https://godotengine.org/license/) and Blender. See [credits](CREDITS.md) for the CC0 environment assets.
+![Lake from the eastern slope](shore.jpg)
+![Mountain range](valley.jpg)
+![Gloves during a cylinder change](reload.jpg)
 
-## New in v0.5
-Sunfall is an eight-shot hand cannon with iron sights and a removable cylinder. The valley now has fractured granite outcrops, sandstone cliffs, scattered scree and a new relay dish. Mirror Lake reflects the landscape and reveals the lake bed in shallow water.
-
-![Mirror Lake](lake.jpg)
-![Sunfall cylinder change](reload.jpg)
-![Granite outcrop](granite.jpg)
-![Red Narrows](canyon.jpg)
+The lake now follows the terrain triangles and uses a baked shoreline reflection. Moving objects are absent from the reflection. Built with [Godot](https://godotengine.org/license/) and Blender. See [credits](CREDITS.md) for the CC0 environment assets.
