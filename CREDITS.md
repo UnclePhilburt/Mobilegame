@@ -45,3 +45,6 @@ The Haven produce stalls, café furniture, Argosy transports and Kestrel escorts
 
 ## Klyra 0.12.0
 Orbit Coffee uses original Blender models of the kiosk, espresso machine, bar tools, drinkware, café furniture and jukebox. The barista and customers are variants of Klyra’s existing Haven residents. The preparation and drinking animations, sound effects and jukebox tracks Half Light and Midnight Window were created for Klyra. The range of hot and iced coffee flavors takes inspiration from the 7 Brew menu at https://7brew.com/menu/.
+
+## Klyra 0.13.0
+The Skylark airframe, cockpit and living quarters, Haven flight deck, lift, freight cases, orbital station, transponders and navigation rings were built in Blender for Klyra. The two ships share one design, with separate liveries and loadouts. The orbital pilot, flight instruments, cargo jobs, atmospheric entry shader and engine sounds are original. Ship interactions and cargo gameplay draw on the design ideas discussed in the Star Citizen Shipyard articles on thrusters, utility systems and cargo capacity. All ship artwork was created for this game.

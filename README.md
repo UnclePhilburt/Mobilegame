@@ -1,12 +1,53 @@
-# Klyra 0.12.0
+# Klyra 0.13.0
 
 [**Download Android APK (ARM64)**](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Klyra.apk) · [32-bit ARM APK](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Klyra-armv7.apk) · [SHA-256 checksums](SHA256SUMS)
 
-Choose ARM64 for most current phones. Use the 32-bit build for older ARMv7 devices. Install one APK. Choose Update to keep your existing Klyra progress. These builds use the same development certificate as 0.11.0. The standalone Armory preview can be uninstalled separately.
+Choose ARM64 for most current phones. Use the 32-bit build for older ARMv7 devices. Install one APK. Choose Update to keep your existing Klyra progress. These builds use the same development certificate as 0.12.0. The standalone Armory preview can be uninstalled separately.
 
-![Haven](haven.jpg)
+![The Skylark twins in the hangar](flight-hangar.jpg)
 
 Explore Haven, choose a destination on Earth, and take Sunfall and Rook into the Sun Engine. This Android test is single-player. All upgrades come from play.
+
+## Flying out of Haven
+
+Tap **Hangar** in Haven or walk to the lift on your left. Take either rear ramp straight into a ship. **Ember** in Bay 01 and **Tide** in Bay 02 are two versions of the same Skylark airframe, each with a saved loadout, cabin lighting, cargo and route.
+
+[Watch the 13-second flight to Breakwater](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Breakwater.mp4). This capture uses timed frames from Godot on desktop with game sounds mixed in. The video does not measure Android performance.
+
+![Walking up the ramp](flight-ramp.jpg)
+
+### On board
+
+- Just inside, face left for **Weapon Rack**. Choose Sunfall or Rook as your first weapon on Earth. You can still swap in combat.
+- On your right, **Cargo & Power** lets you dim the cabin lights or load an optional shipment. Carry clinic supplies to Breakwater for 20 CR, medicine to Pinewatch for 30 CR, or coolant to Cinder Works for 35 CR. Loading a job plots its course. Choosing a different route leaves the cargo on board.
+- Midship, try the bunk on the left or plot a course on the right. Go all the way forward and tap **Pilot Seat** to sit. **Stand Up** lets you walk back down the ramp. The lift at the back of the hangar takes you to Haven’s plaza.
+
+![Inside a Skylark](flight-cabin.jpg)
+
+![The pilot’s seat looking out at Earth](flight-seated.jpg)
+
+### Orbit or autopilot
+
+Open **Earth Chart** and select a marker or a name. The choice saves immediately. Pick **Autopilot** for a guided trip, or go back to the cockpit and choose **Launch / Fly** for manual flight after clearing the bay. The original Earth shortcut in the plaza also works.
+
+- In orbit, steer with your left thumb. Hold **Thrust** to accelerate or **Brake** to slow down. Release to hold your speed. Change **View** to follow your ship from outside.
+- Fly through the five rings in order for 15 CR. A gold arrow points to an off-screen ring. The proximity brake protects the station, relays and edge of the flight area.
+- **Dock** returns you to your pilot seat in the hangar. **Chart** changes your destination. **Land** begins the guided approach.
+- On desktop, use F to interact. During flight, use the arrow keys to steer, W and S for speed, C for the camera, Tab for the chart, and H to dock.
+
+![Manual free flight near Haven](flight-chase.jpg)
+
+![Haven from orbit](flight-orbital.jpg)
+
+### Landing on Earth
+
+Choose one of the eight landmarks, Sun Engine, Open valley or your last position. The game changes from orbit to Earth under cloud cover. The cockpit stays in view for the approach over the actual terrain, followed by a brief fade to first-person play. Tap **Skip** to go straight to the ground. This is a single-player build with manual flight limited to the space around Haven.
+
+Unexplored sites and freight routes use designated approaches about 65–95 meters from the objective. Follow the compass and walk within 10 meters of the gold delivery beacon for payment. The delivery marker replaces fast travel to that destination while the job is active. Discovered landmarks allow direct landings when you have no delivery there.
+
+![Choosing a flight plan](flight-chart.jpg)
+
+![A job in the cargo bay](flight-loaded.jpg)
 
 ## Orbit Coffee
 
