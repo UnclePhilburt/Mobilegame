@@ -1,60 +1,64 @@
-# Klyra
+# Klyra 0.8.0
 
-![Klyra](title.jpg)
+[**Download Android APK (ARM64)**](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Klyra.apk) · [32-bit ARM APK](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Klyra-armv7.apk) · [SHA-256 checksums](SHA256SUMS)
 
-Android test build 0.7.1
+Choose ARM64 for most current phones. Use the 32-bit build for older ARMv7 devices. Install one APK. Choose Update to keep your existing Klyra progress. These builds use the same development certificate as 0.7.1. The standalone Armory preview can be uninstalled separately.
 
-[**Download Android APK · 102.6 MB**](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Klyra.apk) · [SHA-256](SHA256SUMS)
+![Haven](haven.jpg)
 
-Open the APK on an ARM Android device running Android 7 or newer. Choose **Update** over Relay Drift v0.6 or v0.7. This single-player test build uses a development signing certificate.
+Explore Haven, choose a destination on Earth, and take Sunfall and Rook into the Sun Engine. This Android test is single-player. All upgrades come from play.
 
-![Haven orbital concourse](haven.jpg)
+## Weapons
 
-## Haven
-You start in a safe orbital plaza. Walk up to Idris at the red Armory or Sora at the teal Infirmary and tap the bottom prompt. Each vendor sells one permanent upgrade. Your starting 50 credits buy either **25% more hand cannon damage** or **30 extra health**. Ten standard kills earn enough for the other upgrade. You can equip both.
+Use **Swap** beside the ammunition display to change weapons. On desktop, use Tab, 1, 2 or the mouse wheel. Tap **ADS** to aim, hold **Fire** to shoot and tap the ammunition display to reload. Desktop controls are right click, left click and R.
 
-All combat power comes from play. There are no paid boosts, premium credits or real-money purchases.
+- **Sunfall** holds eight rounds. Watch the cylinder swing open, eject spent cases and rotate as the glove loads each round. Tap Fire once a round is ready to close the cylinder and take a shot.
+- **Rook** fires automatically from a 24-shot cell. Hold Fire for a burst. The support hand removes the empty cell and seats a replacement. Switching keeps each weapon’s ammo count.
 
-Tap **Earth** in the upper right or visit Vale at Transit beyond the fountain. Choose **Sun Engine** for combat, **Open valley** for exploration or **Last position** to resume. Use **MAP → Return to Haven** on Earth to come back. Settings and discovered locations carry over from 0.6.
+The bar over an enemy shows remaining health. The pale trail shows the last hit. Red marks regular enemies, orange marks armored or heavy enemies, and gold marks the Regent. A fresh patrol unit takes at least two shots, including with an upgraded Sunfall. Attack labels show when to dodge.
 
-![Fountain garden](garden.jpg)
-![Armory](shop.jpg)
-![Destinations](launch.jpg)
+![Sunfall reload](reload.jpg)
+
+![Enemy health display](field.jpg)
+
+## Graphics
+
+Open **Graphics** from the title screen, the Earth map or the Haven launch panel. Start with Battery, Balanced, High or Ultra. Ultra is the first launch default. Presets keep your preferred camera angle, FPS counter and color adjustments.
+
+| Page | Adjustments |
+| --- | --- |
+| Display | 50–100% render scale, 30–120 FPS cap, anti-aliasing up to 8×, texture filtering up to 16× and FPS counter |
+| World | Model detail, foliage range, decorative plant density, water quality and Earth field of view |
+| Lighting | Shadow distance and resolution, local lights, atmosphere and particles |
+| Color | Brightness, contrast, saturation and glow |
+
+Tap a label to read what it changes. **Preview** shows the scene without the menu. **Apply and save** remembers the changes. **Cancel** restores the last saved profile. **Defaults** restores Ultra. On desktop, open the menu with G while paused, use Tab to switch pages, arrow keys to adjust values, P to preview, Enter to save and Escape to cancel.
+
+If combat stutters, try High first. To keep detail at a lower GPU cost, set anti-aliasing to 2× and render scale to 80%. The HUD remains at native resolution. Device limits may cap the requested frame rate or anti-aliasing. The counter reports render FPS and the slowest frame in each sample window.
+
+![Graphics controls](graphics.jpg)
+
+## Haven and Earth
+
+You begin in Haven. Visit Idris at the Armory or Sora at the Infirmary. Your first 50 credits unlock either 25% more Sunfall damage or 30 extra health. Defeat patrols to earn more credits. Tap Earth or visit Vale at Transit to travel. The Earth map lets you return to Haven.
+
+Move with the left stick and turn by dragging on the right. Push the stick to its outer edge to sprint. Tap the arrow to jump. On desktop, use WASD, mouse, Space, F to interact and M for the map. Approach a landmark within 12 meters to unlock fast travel. Find the market at Breakwater, explore the Cinder Works transfer yard or swim across Mirror Lake.
+
+![Breakwater](plaza.jpg)
+
+![Cinder Works](yard.jpg)
+
+![Red Narrows](canyon.jpg)
 
 ## Sun Engine
-You land at the Threshold. Use **MAP → Sun Engine** to return.
 
-1. Follow the gold rings into Chime Court. Shoot the hovering **Stitch** first to cut off repairs. **Kites** fire twice. **Razors** close in and jump.
-2. Use **ARC** (Q) to stun up to four linked enemies. Shoot a **Needle** in the glowing eye to stop its shot. Use **DASH** (E or Shift) with the stick to escape a **Kiln** blast. Dash goes forward if the stick is centered.
-3. Break both **Bastion** guards with Arc or eye shots. Go through the lifting seal and fight **the Regent**. Dodge its marked blast, then slip between the projectiles. The volleys get wider and faster at half health.
-4. Victory permanently cuts Arc recharge from eight seconds to five. **MAP → Rematch** resets the court, gate and boss while you keep the upgrade.
+1. Enter Chime Court. Shoot the hovering Stitch to stop repairs, watch for Kite bursts and dodge leaping Razors.
+2. Use Arc (Q) to stun up to four linked enemies. Hit Needle in its eye to interrupt a snipe. Dash (E or Shift) out of Kiln’s blast.
+3. Break both Bastion guards with Arc or eye shots. Walk through the lifting seal and fight the Regent. Its volleys get wider and faster at half health.
+4. Victory permanently cuts Arc recharge from eight seconds to five. Choose Rematch on the map to reset the encounter.
 
-Health recovers after four seconds without damage. Ordinary patrols return when you relaunch. The gate saves when both guards fall. This build is single-player. No waves, timer or multiplayer matchmaking.
+Progress and purchases save on this device. Ordinary patrols return when you relaunch. The lake reflects a precomputed panorama of the updated shoreline. Moving actors are absent from the reflection.
 
-![Threshold](entry.jpg)
-![Chime Court](gate.jpg)
-![The Regent](boss.jpg)
+![Sun Engine](gate.jpg)
 
-## Explore
-Open MAP and track **07 Breakwater** for the market, lanterns and well. Track **08 Cinder Works** for the refinery, crane and open machine hall. Walk within 12 metres to unlock fast travel. From the Open valley landing, head south to the junction. Continue south to town or head east for the factory. The houses are closed and the stalls are scenery.
-
-![Breakwater market](plaza.jpg)
-![Cinder Works service yard](yard.jpg)
-![Lattice crane](crane.jpg)
-![Turbine hall](shed.jpg)
-
-## Performance
-Tap **Balanced** next to aim speed in MAP to cycle through **Smooth**, **Ultra** and **Balanced**. Smooth reduces rendering resolution and disables multisampling. Ultra requests native rendering and 8× MSAA. The selection saves locally.
-
-The HUD reports FPS and the slowest frame in milliseconds during each sampling window. Lower peak times mean fewer long frames. At a steady 60 FPS each frame takes about 16.7 ms. Test the same walking route on each setting to compare.
-
-## Controls
-- Push the left stick to move and reach its outer edge to sprint. Drag on the right to look.
-- Tap the arrow to jump. Use ADS to aim, hold FIRE to shoot and tap the ammo indicator to reload.
-- Swim across Mirror Lake or battle patrols in the valley. There are no waves or timers.
-
-![Lake from the eastern slope](shore.jpg)
-![Mountain range](valley.jpg)
-![Gloves during a cylinder change](reload.jpg)
-
-The lake now follows the terrain triangles and uses a baked shoreline reflection. Moving objects are absent from the reflection. Built with [Godot](https://godotengine.org/license/) and Blender. See [credits](CREDITS.md) for the CC0 environment assets.
+Captured in Godot on desktop. Android performance and appearance depend on the device. [Credits and licenses](CREDITS.md)

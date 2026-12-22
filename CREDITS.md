@@ -20,3 +20,16 @@ Additional Poly Haven CC0 assets for Earth
 
 ## Haven
 The orbital city, fountains and inhabitants were modeled for Klyra. Earth day map and cloud map by Solar System Scope, https://www.solarsystemscope.com/textures/ under Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. The sky shader combines and relights both maps.
+
+## Klyra 0.8.0
+The Rook carbine, Sunfall revolver, cartridges, hand and sleeve meshes, animations and synthesized sounds are original Klyra assets. This release updates the Haven crew, couriers, orbital city, seven enemies, Earth districts, Sun Engine, rock formations, vegetation, gate drive and uplink. Additional rock face maps from Poly Haven, CC0 https://polyhaven.com/a/rock_face_02
+## Klyra character heads
+
+Idris and Sora use adjusted MakeHuman hm08 head topology and low-poly eyes with fitted eye textures, reworked head-only UVs and detailed geometric brows and lashes. Idris also has short facial stubble. All external source assets listed here are CC0.
+
+- MakeHuman base, age and facial morph targets, eyes and iris texture. Source at https://github.com/makehumancommunity/makehuman/tree/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data . Copyright holders and license are identified in the individual model and target headers. https://github.com/makehumancommunity/makehuman/blob/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/LICENSE.ASSETS.md
+- Idris face albedo adapted from mindfront_skin_male_african_middleage by Mindfront. https://static.makehumancommunity.org/assets/assetpacks/skins02.html
+- Sora face albedo adapted from callharvey3d_midtoned_female by callharvey3d. https://static.makehumancommunity.org/assets/assetpacks/skins01.html
+
+
+For a lighter mesh on mobile, male_lod.blend has 9,401 triangles and female_lod.blend has 8,531. Their textures, spatial alignment and material names match the detailed versions.
