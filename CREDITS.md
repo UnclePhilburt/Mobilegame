@@ -1,9 +1,7 @@
-# Relay Drift 0.4 • Alpine Valley
-Made with Godot 4.7.2 and Blender 4.3.2. The models of the rifle, gloves, sleeves, magazine and interceptor were created for this project.
+# Relay Drift 0.5 • Sunfall
+Made with Godot 4.7.2 and Blender 4.3.2. The models of the hand cannon, detachable cylinder, gloves, sleeves, pines, relay dish, rock formations and interceptor were created for this project.
 
 The terrain, supplies, textures and sky use the following CC0 assets from Poly Haven.
-- https://polyhaven.com/a/rock_face_02
-- https://polyhaven.com/a/boulder_01
 - https://polyhaven.com/a/old_military_crate
 - https://polyhaven.com/a/metal_plate_02
 - https://polyhaven.com/a/dark_rock_02
@@ -18,3 +16,4 @@ Additional Poly Haven CC0 assets for Earth
 - https://polyhaven.com/a/snow_02
 - https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky
 - https://polyhaven.com/a/fern_02
+- https://polyhaven.com/a/rocky_trail
