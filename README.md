@@ -1,18 +1,38 @@
-# Klyra 0.11.0
+# Klyra 0.12.0
 
 [**Download Android APK (ARM64)**](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Klyra.apk) · [32-bit ARM APK](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Klyra-armv7.apk) · [SHA-256 checksums](SHA256SUMS)
 
-Choose ARM64 for most current phones. Use the 32-bit build for older ARMv7 devices. Install one APK. Choose Update to keep your existing Klyra progress. These builds use the same development certificate as 0.10.0. The standalone Armory preview can be uninstalled separately.
+Choose ARM64 for most current phones. Use the 32-bit build for older ARMv7 devices. Install one APK. Choose Update to keep your existing Klyra progress. These builds use the same development certificate as 0.11.0. The standalone Armory preview can be uninstalled separately.
 
 ![Haven](haven.jpg)
 
 Explore Haven, choose a destination on Earth, and take Sunfall and Rook into the Sun Engine. This Android test is single-player. All upgrades come from play.
 
+## Orbit Coffee
+
+From your arrival point in Haven, head diagonally forward and right. Look for the red **Orbit Coffee** sign by the Infirmary. Walk up to the counter and tap **Coffee Menu**. All drinks are free and have no effect on combat.
+
+[Watch the robot barista and customers in motion](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Orbit-Coffee.mp4). This 26-second clip uses the game models and animations on a Godot test stage. The screenshots below show the café in Haven.
+
+![Orbit Coffee in Haven](orbit-counter.jpg)
+
+Order a mocha with hazelnut and caramel, white chocolate and sea salt, toasted marshmallow, or banana and hazelnut. There are also two lattes, a breve and a cappuccino. Each drink comes hot or iced, with optional oat milk and an extra shot.
+
+![The coffee menu with an iced Polar Mocha selected](orbit-menu.jpg)
+
+Tap **Place order** to follow the robot through six steps. Watch it pull espresso, move the cup, add syrup, scoop ice or steam milk, pour and serve. For the cappuccino it lets the crema settle instead of adding syrup. Tap **Free Look** or move to leave the close-up. Tap **Watch** near the counter to rejoin it. Your finished order waits on the saucer until you pick it up or leave Haven.
+
+![Pouring oat milk into an iced mocha](orbit-pour.jpg)
+
+Tap **Pick Up Coffee** to carry your drink around Haven. Take three sips to finish it. For a seat, approach the empty stool at the right-hand table and tap **Sit at Table**. Move to stand. The jukebox on the left cycles through *Half Light*, *Midnight Window* and silence.
+
+![Joining customers at their table in Haven](orbit-table.jpg)
+
 ## Life in Haven
 
 Walk through the doves at the entrance and watch them scatter. Near the Armory and Infirmary, look for the red market canopies. Seven residents in three groups take turns speaking and listening through gestures and nods. The conversations are silent. The produce stands are scenery. Idris, Sora and Vale still run the shops and Transit.
 
-The other 24 residents walk the plaza, bridges and gardens. Step into someone’s path, then move aside to watch them brake, settle their weight and walk on. Feet roll from heel to toe, strides shorten on slopes and heads turn into bends. Residents no longer wave at you.
+Another 24 residents walk the plaza, bridges and gardens. Step into someone’s path, then move aside to watch them brake, settle their weight and walk on. Feet roll from heel to toe, strides shorten on slopes and heads turn into bends. Residents no longer wave at you.
 
 [Watch 19 seconds of walking and conversation animation](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Haven-Walks.mp4). This Godot test stage shows the twelve newest residents in four groups of three, followed by a conversation. The music is from the fountain show.
 

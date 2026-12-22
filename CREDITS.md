@@ -42,3 +42,6 @@ The twelve additional Haven residents, walking and greeting animations are origi
 
 ## Klyra 0.11.0
 The Haven produce stalls, café furniture, Argosy transports and Kestrel escorts were modeled in Blender for Klyra. The koi, doves, fountain choreography, walking solver and conversation gestures are original work. The fountain theme, bird calls and feeding sounds were synthesized for this build.
+
+## Klyra 0.12.0
+Orbit Coffee uses original Blender models of the kiosk, espresso machine, bar tools, drinkware, café furniture and jukebox. The barista and customers are variants of Klyra’s existing Haven residents. The preparation and drinking animations, sound effects and jukebox tracks Half Light and Midnight Window were created for Klyra. The range of hot and iced coffee flavors takes inspiration from the 7 Brew menu at https://7brew.com/menu/.
