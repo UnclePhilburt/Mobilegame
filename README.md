@@ -1,12 +1,29 @@
-# Klyra 0.9.0
+# Klyra 0.10.0
 
 [**Download Android APK (ARM64)**](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Klyra.apk) · [32-bit ARM APK](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Klyra-armv7.apk) · [SHA-256 checksums](SHA256SUMS)
 
-Choose ARM64 for most current phones. Use the 32-bit build for older ARMv7 devices. Install one APK. Choose Update to keep your existing Klyra progress. These builds use the same development certificate as 0.8.0. The standalone Armory preview can be uninstalled separately.
+Choose ARM64 for most current phones. Use the 32-bit build for older ARMv7 devices. Install one APK. Choose Update to keep your existing Klyra progress. These builds use the same development certificate as 0.9.0. The standalone Armory preview can be uninstalled separately.
 
 ![Haven](haven.jpg)
 
 Explore Haven, choose a destination on Earth, and take Sunfall and Rook into the Sun Engine. This Android test is single-player. All upgrades come from play.
+
+## The people of Haven
+
+Twelve new residents join the nineteen couriers and three shopkeepers. Look for the engineer in yellow and the courier in red as you enter the plaza. An arborist robot walks the bridge to the glasshouse, where the gardener checks on the flower beds.
+
+Each walker takes steps based on distance traveled. Boots roll from heel to toe, knees bend for the ground underfoot and arms follow the stride. Walkers slow down near other residents and pause along their routes. Approach the new residents from the front and they may look over and wave. The shopkeepers turn toward you and nod. Idris, Sora and Vale still handle the shops and Transit.
+
+The new residents are ambient characters. They have no dialogue menus or quests.
+
+[Download the motion preview](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Haven-Walks.mp4) · Four groups of three, captured on a Godot test stage.
+
+![Courier greeting the player](courier.jpg)
+
+![Arborist on the bridge](arborist.jpg)
+
+![Lumen gardener](gardener.jpg)
+
 
 ## Lumen glasshouse
 

@@ -36,3 +36,6 @@ For a lighter mesh on mobile, male_lod.blend has 9,401 triangles and female_lod.
 
 ## Klyra 0.9.0
 The orbital dome, plaza arches, gardens, shuttles, Lumen conservatory, footbridges, trees, flowers, butterflies and robot destruction effects were created for Klyra. The garden uses the previously credited ground, bark and paving textures. The explosion sounds are original synthesised audio.
+
+## Klyra 0.10.0
+The twelve additional Haven residents, walking and greeting animations are original Klyra work. Human heads and eyes use the credited MakeHuman assets and adaptations above. The Earth sky uses a 2048 × 1024 precomputed color pass of the original sky panorama with sun and horizon lighting rendered in game.
