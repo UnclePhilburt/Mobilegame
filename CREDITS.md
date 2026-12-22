@@ -48,3 +48,6 @@ Orbit Coffee uses original Blender models of the kiosk, espresso machine, bar to
 
 ## Klyra 0.13.0
 The Skylark airframe, cockpit and living quarters, Haven flight deck, lift, freight cases, orbital station, transponders and navigation rings were built in Blender for Klyra. The two ships share one design, with separate liveries and loadouts. The orbital pilot, flight instruments, cargo jobs, atmospheric entry shader and engine sounds are original. Ship interactions and cargo gameplay draw on the design ideas discussed in the Star Citizen Shipyard articles on thrusters, utility systems and cargo capacity. All ship artwork was created for this game.
+
+## Klyra 0.14.0
+Lumen Terminal, the passenger lounge and freight equipment, the skybridge, lift, additional docking arms and visitor ships were modeled in Blender for Klyra. The moving elevator, pilot registry, dispatch desk, port traffic and elevator audio are original. The [RSI hangar FAQ](https://support.robertsspaceindustries.com/hc/en-us/articles/115013325128-Hangar-FAQs) and [Star Citizen Wiki hangar article](https://starcitizen.tools/Hangar) informed the idea of connecting a public transit hall with a personal ship bay.

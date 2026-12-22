@@ -1,16 +1,52 @@
-# Klyra 0.13.0
+# Klyra 0.14.0
 
 [**Download Android APK (ARM64)**](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Klyra.apk) · [32-bit ARM APK](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Klyra-armv7.apk) · [SHA-256 checksums](SHA256SUMS)
 
-Choose ARM64 for most current phones. Use the 32-bit build for older ARMv7 devices. Install one APK. Choose Update to keep your existing Klyra progress. These builds use the same development certificate as 0.12.0. The standalone Armory preview can be uninstalled separately.
+Choose ARM64 for most current phones. Use the 32-bit build for older ARMv7 devices. Install one APK. Choose Update to keep your existing Klyra progress. These builds use the same development certificate as 0.13.0. The standalone Armory preview can be uninstalled separately.
 
-![The Skylark twins in the hangar](flight-hangar.jpg)
+![The new public terminal beyond Haven Gardens](port.jpg)
+
+![Haven’s garden dome and the eight visitor docks](port-orbit.jpg)
 
 Explore Haven, choose a destination on Earth, and take Sunfall and Rook into the Sun Engine. This Android test is single-player. All upgrades come from play.
 
+## Walk from Haven to your ship
+
+You start facing the river. Walk straight across both bridges, through the middle of Lumen Glasshouse and under the **Spaceport** sign. Follow the gold arrows down the skybridge. You can walk this whole route in either direction without a loading screen.
+
+[Watch the continuous walk to the cockpit](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Haven-Spaceport.mp4). This 22-second preview uses frames captured from Godot on a desktop, played at 1.33× speed with game audio mixed in. It predates the final sky orientation and traffic adjustments. It cannot predict phone performance.
+
+![The entrance through Lumen](port-lumen.jpg)
+
+### Lumen Terminal
+
+- **Straight ahead** is the private hangar lift. Walk inside, tap **My Dock** once and keep looking around as it descends 32 meters. The opposite doors open toward your ships. Walk up a rear ramp. On the way back, step into the same lift and tap **Terminal / Haven**.
+- **Star Lounge** is on the left. Approach its counter and open **Dock Services**. Choose a pilot callsign and lighting color. Your dock number is assigned automatically. These details, both ships and their individual equipment are saved on this device.
+- **Freight** is on the right. Pick a ship and a shipment to load it and set its course. A moving hoist serves the freight yard. Watch the traffic boards for the ships passing the windows.
+
+**Route** cycles the navigation arrow between the lift, lounge, freight counter and gardens. For a shortcut, open the Earth menu in Haven and tap **Fast Dock**.
+
+![The passenger lounge](port-lounge.jpg)
+
+![Dock services at the Star Lounge](port-registry.jpg)
+
+![Freight yard and check-in](port-freight.jpg)
+
+![Freight dispatch](port-jobs.jpg)
+
+![Inside the lift](port-car.jpg)
+
+### Your private dock
+
+The two pier extensions bring the station’s width to about 298 meters. Behind the flight terminal, the 160-meter dome covers Haven Gardens. You can fly around them in orbit. Their eight visitor berths are exterior scenery. This build has one private hangar per local save. Multiplayer and visits to other players’ hangars are still future work.
+
+![Opening onto the private dock](port-berth.jpg)
+
+![The Skylark twins](port-twins.jpg)
+
 ## Flying out of Haven
 
-Tap **Hangar** in Haven or walk to the lift on your left. Take either rear ramp straight into a ship. **Ember** in Bay 01 and **Tide** in Bay 02 are two versions of the same Skylark airframe, each with a saved loadout, cabin lighting, cargo and route.
+**Ember** in Bay 01 and **Tide** in Bay 02 are two versions of the same Skylark airframe, each with a saved loadout, cabin lighting, cargo and route.
 
 [Watch the 13-second flight to Breakwater](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Breakwater.mp4). This capture uses timed frames from Godot on desktop with game sounds mixed in. The video does not measure Android performance.
 
@@ -20,7 +56,7 @@ Tap **Hangar** in Haven or walk to the lift on your left. Take either rear ramp 
 
 - Just inside, face left for **Weapon Rack**. Choose Sunfall or Rook as your first weapon on Earth. You can still swap in combat.
 - On your right, **Cargo & Power** lets you dim the cabin lights or load an optional shipment. Carry clinic supplies to Breakwater for 20 CR, medicine to Pinewatch for 30 CR, or coolant to Cinder Works for 35 CR. Loading a job plots its course. Choosing a different route leaves the cargo on board.
-- Midship, try the bunk on the left or plot a course on the right. Go all the way forward and tap **Pilot Seat** to sit. **Stand Up** lets you walk back down the ramp. The lift at the back of the hangar takes you to Haven’s plaza.
+- Midship, try the bunk on the left or plot a course on the right. Go all the way forward and tap **Pilot Seat** to sit. **Stand Up** lets you walk back down the ramp. The lift at the back of the hangar takes you to the terminal.
 
 ![Inside a Skylark](flight-cabin.jpg)
 
@@ -37,7 +73,9 @@ Open **Earth Chart** and select a marker or a name. The choice saves immediately
 
 ![Manual free flight near Haven](flight-chase.jpg)
 
-![Haven from orbit](flight-orbital.jpg)
+![Haven’s expanded orbital port](port-complex.jpg)
+
+![Docks 05 to 08](port-wing.jpg)
 
 ### Landing on Earth
 
@@ -51,7 +89,7 @@ Unexplored sites and freight routes use designated approaches about 65–95 mete
 
 ## Orbit Coffee
 
-From your arrival point in Haven, head diagonally forward and right. Look for the red **Orbit Coffee** sign by the Infirmary. Walk up to the counter and tap **Coffee Menu**. All drinks are free and have no effect on combat.
+From your starting point, turn around to face the fountain and head diagonally forward and right. Look for the red **Orbit Coffee** sign by the Infirmary. Walk up to the counter and tap **Coffee Menu**. All drinks are free and have no effect on combat.
 
 [Watch the robot barista and customers in motion](https://raw.githubusercontent.com/UnclePhilburt/Mobilegame/main/Orbit-Coffee.mp4). This 26-second clip uses the game models and animations on a Godot test stage. The screenshots below show the café in Haven.
 
@@ -85,7 +123,7 @@ Another 24 residents walk the plaza, bridges and gardens. Step into someone’s 
 
 ### By the water
 
-Turn around at spawn and follow the **Glasshouse** marker. At either river, face the water from the bank or a bridge and tap **Feed Koi**. Look down to see fish gather around the floating food. Feeding costs no credits.
+Follow the **Port via Lumen** marker from spawn. At either river, face the water from the bank or a bridge and tap **Feed Koi**. Look down to see fish gather around the floating food. Feeding costs no credits.
 
 Return to the central fountain for a musical water and light show. When it ends, approach the pool and tap **Play Fountain** to repeat it. Look up between the two shops to see freighters and their escorts beyond the dome.
 
@@ -95,7 +133,7 @@ Return to the central fountain for a musical water and light show. When it ends,
 
 ## Lumen glasshouse
 
-When you enter Haven, **turn around and cross both bridges**. The arrow beside Glasshouse shows which way to go. Walk through the gold arch under the Lumen sign. You can come in from all four sides. The long aisle follows the outer garden path.
+When you enter Haven, **walk forward across both bridges**. Walk through the gold arch under the Lumen sign. You can come in from all four sides. The long aisle follows the outer garden path.
 
 Each of the eight beds has a different mix of flowers. Look up for hanging baskets and watch the butterflies settle on blooms. Head back outside to follow either river, walk through the flowering groves or watch the shuttles pass under the dome. The shops and Transit are still in the center.
 
